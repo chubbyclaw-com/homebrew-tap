@@ -2,25 +2,25 @@
 cask "cclaw" do
   auto_updates true
 
-  version "0.20.0"
+  version "0.21.0"
 
   on_macos do
     on_arm do
-      sha256 "979bd8dae12a37d208230b6f61fc324086a1dde391b9467cd67a3646b16518ce"
+      sha256 "531f834cdfcee68fe6a4f376dad3c40b5791abe0033f518f4af073f1b2cc1411"
       url "https://github.com/chubbyclaw-com/cclaw/releases/download/v#{version}/cclaw_darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "c2ddf55c0d5cd36559977c762855c926c0479e0bc596ad328825336df8b8cf37"
+      sha256 "b102aa431e9021f869a4b09be175a550c60a4f93c3c2cd390addc99c5efdfe74"
       url "https://github.com/chubbyclaw-com/cclaw/releases/download/v#{version}/cclaw_darwin_amd64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "f467d6191ff74a9beb996c29ee08353dd83768a9523fd625ac9368c232360595"
+      sha256 "5fd46c0f54fa46d6fa929d3dbb0271240b7b5762f0aebdbe34e827e219bfdb9b"
       url "https://github.com/chubbyclaw-com/cclaw/releases/download/v#{version}/cclaw_linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "d44b2550e78a8043be873c441c75578f6f048dc9fe7aa281284c7989d38c56a3"
+      sha256 "f7115a8a5b43f59ce0220d68631516e35dcaa70eeba560362b9834a0d146973f"
       url "https://github.com/chubbyclaw-com/cclaw/releases/download/v#{version}/cclaw_linux_amd64.tar.gz"
     end
   end
