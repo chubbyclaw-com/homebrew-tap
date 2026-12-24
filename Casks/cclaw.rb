@@ -3,25 +3,25 @@ cask "cclaw" do
   auto_updates true
   arch arm: "arm64", intel: "amd64"
 
-  version "0.27.3"
+  version "0.28.0"
 
   on_macos do
     on_arm do
-      sha256 "a5245056a7f5f63f215e36080828b55f03f43abbefc7bcd8e5b4f848cbc02be4"
+      sha256 "7bb43a02a24c070799b3a25bb49b040fa1960b59c6a2a62e43df7560e3f1758a"
       url "https://github.com/chubbyclaw-com/cclaw/releases/download/v#{version}/cclaw_darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "13dab1f7ef7b0b11f424e530cf4b5e9120e6720904d2f232d1c740e4a52daafe"
+      sha256 "0bc5c6b8a5807fcfabca4ca7915fd6676e2494e5679a5d834cb7d037b3e13b8a"
       url "https://github.com/chubbyclaw-com/cclaw/releases/download/v#{version}/cclaw_darwin_amd64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "c2f1171086a778ae431c8a9b7d4b9afbbd2d57de3c7d053f099be8a8a8bc4712"
+      sha256 "641d1a040118837f968088a4a402843936ed74c987307919cf5c2e7d5dda784a"
       url "https://github.com/chubbyclaw-com/cclaw/releases/download/v#{version}/cclaw_linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "838c848e32df62caf8adf66d074d4f5c656107f3df1e67b29f9c187ebea14f77"
+      sha256 "6bd8da48fa0744fb379e8a260bf37b3cacb2f0f79514ff0e63aab9376f60c90f"
       url "https://github.com/chubbyclaw-com/cclaw/releases/download/v#{version}/cclaw_linux_amd64.tar.gz"
     end
   end
@@ -147,7 +147,7 @@ if [ "$os" = darwin ]; then
 		fail "cclaw $version is not signed by ChubbyClaw (codesign) — not installing it"
 fi
     SH
-    run "/bin/sh", args: ["{{staged_path}}/cask-verify.sh", "0.27.3", arch, "{{staged_path}}/cclaw"], network_access: true
+    run "/bin/sh", args: ["{{staged_path}}/cask-verify.sh", "0.28.0", arch, "{{staged_path}}/cclaw"], network_access: true
     remove "cask-verify.sh"
   end
 
